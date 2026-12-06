@@ -237,9 +237,8 @@ a.btn--ghost:active { background: rgba(53, 169, 167, .16); border-color: var(--t
   align-items: baseline;
   gap: .55rem;
   text-decoration: none;
-  margin-right: auto;
 }
-.wordmark__name { font-weight: 600; letter-spacing: -.015em; }
+.wordmark__name { white-space: nowrap; font-weight: 600; letter-spacing: -.015em; }
 .wordmark__meta {
   font-family: var(--mono);
   font-size: var(--fs-mono);
@@ -248,14 +247,20 @@ a.btn--ghost:active { background: rgba(53, 169, 167, .16); border-color: var(--t
   text-transform: uppercase;
 }
 
-.nav { display: none; gap: var(--sp-4); font-size: var(--fs-sm); }
-.nav a { color: var(--on-navy-mute); text-decoration: none; }
+.nav {
+  display: none;
+  flex: 1;
+  justify-content: space-evenly;
+  gap: var(--sp-3);
+  font-size: var(--fs-sm);
+}
+.nav a { color: var(--on-navy-mute); text-decoration: none; white-space: nowrap; }
 .nav a:hover { color: var(--teal); }
 
-.masthead a.btn--sm { display: none; }
+.masthead a.btn--sm { display: none; white-space: nowrap; }
 
-@media (min-width: 48rem) { .nav { display: flex; } }
-@media (min-width: 60rem) { .masthead a.btn--sm { display: inline-block; } }
+@media (min-width: 56rem) { .nav { display: flex; } }
+@media (min-width: 76rem) { .masthead a.btn--sm { display: inline-block; } }
 
 /* --- 7. Hero ------------------------------------------------------------- */
 
