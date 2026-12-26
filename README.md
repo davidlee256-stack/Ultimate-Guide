@@ -41,6 +41,14 @@ cantilever-house-constructcraft-bonsai/
                               setup as cantilever-house/ (shared fonts.css and
                               favicons, inline styles). Linked from section 06.
 
+openart-bim-render-cheat-sheet/
+  index.html                  Stand-alone page: "How to Get Accurate BIM
+                              Renders in OpenArt". Lives at
+                              /openart-bim-render-cheat-sheet/. Fonts, images
+                              and styles are all inside the file. To use an
+                              affiliate link, set OPENART_LINK near the bottom.
+                              Linked from section 07, "Accurate BIM Renders".
+
 assets/
   cover.png                   Book cover, 593x780, shown in the hero.
   cover-placeholder.svg       Stand-in if cover.png ever goes missing, so the
